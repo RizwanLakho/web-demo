@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Amiri+Quran&display=swap");
+
+@import "tailwindcss";
+
+/* Custom Urdu Font */
+@font-face {
+    font-family: 'Urdu';
+    src: url('./assets/urdu.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Custom Quran Font */
+@font-face {
+    font-family: 'QuranFont';
+    src: url('./assets/quran.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    font-family: 'Urdu', 'Noto Nastaliq Urdu',
+        -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+        sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Apply Urdu font globally */
+* {
+    font-family: 'Urdu', 'Noto Nastaliq Urdu', sans-serif;
+}
+
+/* Ensure Urdu font is applied to all text */
+.font-urdu {
+    font-family: 'Urdu', 'Noto Nastaliq Urdu', sans-serif;
+}
+
+/* Quran Arabic font */
+.font-quran {
+    font-family: 'QuranFont', 'Amiri Quran', serif;
+}
